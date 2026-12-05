@@ -21,7 +21,7 @@
   "name": "@ztrade/ingestion",
   "dependencies": {
     "@ztrade/core": "workspace:*",
-    "zod": "^3.24.1",
+    "zod": "^4.6.6",
     "ws": "^8.18.0"
   }
 }
